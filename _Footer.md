@@ -1,0 +1,1 @@
+<center>MWTG &copy; 2019. All rights reserved.</center>
